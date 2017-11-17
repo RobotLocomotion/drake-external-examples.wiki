@@ -1,4 +1,10 @@
-This is the most recent reviewable.io "review completion condition script" for Drake-Shambhala, which repository admins can edit [here](https://reviewable.io/repositories#RobotLocomotion%2Fdrake-shambhala%2F65).  This page is for backup purposes.  Please try to keep it sync'd with the service.
+## Enabling/Disabling
+
+Simply login to [Reviewable/Repositories](https://reviewable.io/repositories), find this repository and turn the slider on/off as desired.
+
+## Completion Condition
+
+This is the most recent "review completion condition script" for Drake-Shambhala, which repository admins can edit [here](https://reviewable.io/repositories#RobotLocomotion%2Fdrake-shambhala%2F65).  This page is for backup purposes.  Please try to keep it sync'd with the service.
 
 ```js
 // Any time you edit this file, paste the final version into the drake-shambhala wiki for backup:
