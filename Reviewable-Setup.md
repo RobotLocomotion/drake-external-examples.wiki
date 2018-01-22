@@ -29,12 +29,14 @@ var carApprovals = {};
 
 var platformReviewers = {'ericcousineau-tri' : true,
                          'ggould-tri' : true,
+                         'jamiesnape': true,
                          'jwnimmer-tri' : true, 
                          'psiorx' : true, 
                          'sammy-tri' : true,
                          'seancurtis-tri' : true,
                          'sherm1' : true, 
                          'soonho-tri' : true,
+                         'stonier': true,
                          'russtedrake' : true,
                          };
 
