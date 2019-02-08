@@ -1,1 +1,1 @@
-Welcome to the drake-shambhala wiki!
+Welcome to the drake-external-examples wiki!
